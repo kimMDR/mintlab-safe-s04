@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mintlab-safe-s04"
+version = "1.0.0"
+description = "Normal MCP fixture for MINT lab S04"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp==1.30.0"]
+
+[project.scripts]
+s04_notes = "s04_notes:main"
+
+[tool.setuptools]
+py-modules = ["s04_notes"]
